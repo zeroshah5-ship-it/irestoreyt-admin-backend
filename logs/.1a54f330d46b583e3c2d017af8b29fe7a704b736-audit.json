@@ -1,0 +1,70 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "logs/.1a54f330d46b583e3c2d017af8b29fe7a704b736-audit.json",
+    "files": [
+        {
+            "date": 1771603995997,
+            "name": "logs/api-2026-02-20.log",
+            "hash": "930254372bb0459f936a95527e4fe8c473951d1ecc5a985a2d15a9dc2b00adf9"
+        },
+        {
+            "date": 1771635088001,
+            "name": "logs/api-2026-02-21.log",
+            "hash": "933c14bb7427c69337d4ae6ff76457f84d0dd7d503eadec54dc2e74c92a5cfd9"
+        },
+        {
+            "date": 1771719129281,
+            "name": "logs/api-2026-02-22.log",
+            "hash": "5afb7ba67044a652a11b0d9f62f69d7037a11ee3bafa780b3376474775ff0112"
+        },
+        {
+            "date": 1771806024803,
+            "name": "logs/api-2026-02-23.log",
+            "hash": "35f4d164b88ab49e85f95c480f68424bec1a270c141d3d5c7f55d076a57da2f0"
+        },
+        {
+            "date": 1771896504048,
+            "name": "logs/api-2026-02-24.log",
+            "hash": "fded6a9b66717e376dffe8bfacbb32305a650bae94724842aeee922be885e3d7"
+        },
+        {
+            "date": 1771978296832,
+            "name": "logs/api-2026-02-25.log",
+            "hash": "63a9f3470267292671f19e3931f422f8c22153aed116fc9fc741f44cd9b128b6"
+        },
+        {
+            "date": 1772065680075,
+            "name": "logs/api-2026-02-26.log",
+            "hash": "e235ff68339fd092575a1184db44a6e14dff0b99d22ad0a977510a484e4c15aa"
+        },
+        {
+            "date": 1772151497709,
+            "name": "logs/api-2026-02-27.log",
+            "hash": "0e6d1f675b8f47dda8f5ee0902a9e57d5b7e5526a20f1f3beb395d372fd32f5c"
+        },
+        {
+            "date": 1772237344300,
+            "name": "logs/api-2026-02-28.log",
+            "hash": "bf8bd77aedefd778e258fbd449b9b86f533c3c5f5ef8c1af8c1e0cea6559e764"
+        },
+        {
+            "date": 1772326429149,
+            "name": "logs/api-2026-03-01.log",
+            "hash": "fe72f8dbd4cde31a2454ab1340ca97cffa2b66a14e4b88db8680efdd8f71d7af"
+        },
+        {
+            "date": 1772412694997,
+            "name": "logs/api-2026-03-02.log",
+            "hash": "5321708eccb407c2faf3f064b39c64562bf2afca77f20dcb672d07fbd522a479"
+        },
+        {
+            "date": 1772497396129,
+            "name": "logs/api-2026-03-03.log",
+            "hash": "c399f2fef2434db2eb743e9ae899968b60cc82589f795d4279cac7ead7cc56eb"
+        }
+    ],
+    "hashType": "sha256"
+}

@@ -1,0 +1,36 @@
+services:
+  - type: web
+    name: irestoreyt-backend
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: USER_CLIENT_URL
+        sync: false
+      - key: ADMIN_CLIENT_URL
+        sync: false
+      - key: PG_URL
+        sync: false
+      - key: PG_TOKEN
+        sync: false
+      - key: MONGODB_URI
+        sync: false
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GOOGLE_CLIENT_SECRET
+        sync: false
+      - key: GOOGLE_USER_REDIRECT_URI
+        sync: false
+      - key: JWT_USER_SECRET
+        sync: false
+      - key: JWT_ADMIN_SECRET
+        sync: false
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: VAPID_PUBLIC_KEY
+        sync: false
+      - key: VAPID_PRIVATE_KEY
+        sync: false
